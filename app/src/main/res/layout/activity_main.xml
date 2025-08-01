@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white">
+
+
+    <ImageView
+        android:layout_width="200sp"
+        android:layout_height="200sp"
+        android:src="@drawable/mv"
+        android:layout_gravity="center">
+
+    </ImageView>
+
+    <Button
+        android:onClick="login"
+        android:layout_width="800px"
+        android:layout_height="200px"
+        android:text="Login"
+        android:textColor="@color/white"
+        android:textSize="80px"
+        android:textAlignment="center"
+        android:background="#F3780B"
+        android:layout_marginTop="150dp">
+
+    </Button>
+</LinearLayout>
+
